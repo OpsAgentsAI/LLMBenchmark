@@ -1,0 +1,57 @@
+{
+  "name": "pinchbench",
+  "description": "PinchBench — real-world benchmarks for AI coding agents on OpenClaw. Run a suite of practical agent tasks (calendar, email, research, coding, multi-step workflows), grade them, and submit to the leaderboard.",
+  "version": "2.0.0",
+  "author": {
+    "name": "MSApps / OpsAgents",
+    "url": "https://opsagents.agency"
+  },
+  "license": "MIT",
+  "homepage": "https://pinchbench.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/OpsAgentsAI/LLMBenchmark"
+  },
+  "keywords": [
+    "benchmark",
+    "evaluation",
+    "openclaw",
+    "agent",
+    "leaderboard",
+    "pinchbench",
+    "llm",
+    "model-comparison",
+    "tool-use",
+    "multi-step-reasoning"
+  ],
+  "platforms": [
+    "claude-code",
+    "cowork"
+  ],
+  "visibility": "private",
+  "topics": [
+    "benchmark",
+    "evaluation"
+  ],
+  "sources": {
+    "upstream": "https://github.com/pinchbench/skill",
+    "fork": "https://github.com/OpsAgentsAI/LLMBenchmark"
+  },
+  "bundled_skills": [
+    {
+      "name": "pinchbench",
+      "author": "PinchBench / OpsAgents",
+      "description": "Run PinchBench benchmark suites against OpenClaw agents and submit results"
+    }
+  ],
+  "bundled_commands": [
+    {
+      "name": "pinchbench-run",
+      "description": "Kick off a PinchBench benchmark run against a model"
+    },
+    {
+      "name": "pinchbench-results",
+      "description": "Summarize the latest PinchBench results JSON"
+    }
+  ]
+}
